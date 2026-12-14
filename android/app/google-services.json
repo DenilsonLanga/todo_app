@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "444935841806",
+    "project_id": "firstproject-ca762",
+    "storage_bucket": "firstproject-ca762.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444935841806:android:766fa6438d4a11e85ab45f",
+        "android_client_info": {
+          "package_name": "com.example.doto_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "444935841806-358qnu8gibacu70ppvodr1b1q1eoaj2f.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.doto_app",
+            "certificate_hash": "92e8c2e47e4eb8348b5cd4eccc918cf94c1bef90"
+          }
+        },
+        {
+          "client_id": "444935841806-jjbr312im36ofotf9l4lfrrdcjcntjhv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsEJTCBacJYsA7-FPr5tvQ9mwKXYMMagM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "444935841806-jjbr312im36ofotf9l4lfrrdcjcntjhv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444935841806:android:3f2e1bf20b7117455ab45f",
+        "android_client_info": {
+          "package_name": "com.example.firstproject"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "444935841806-jjbr312im36ofotf9l4lfrrdcjcntjhv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsEJTCBacJYsA7-FPr5tvQ9mwKXYMMagM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "444935841806-jjbr312im36ofotf9l4lfrrdcjcntjhv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
